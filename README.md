@@ -171,3 +171,9 @@ You may refer to related work that serves as foundations for our framework and c
 ```
 
 **Thank you for your interest in our work!**
+
+
+## ✨ Have fun!
+This is a spare-time hobby project.
+No SLA, maintenance happens on free time.
+⭐ Star if you like it!
